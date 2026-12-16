@@ -1,0 +1,59 @@
+{
+ "checked": "2026-12-16",
+ "stores": {
+  "Biedronka": {
+   "url": "https://www.biedronka.pl/pl/gazetki",
+   "flyer": true
+  },
+  "Lidl": {
+   "url": "https://www.lidl.pl/c/nasze-gazetki/s10008614",
+   "flyer": true
+  },
+  "Kaufland": {
+   "url": "https://sklep.kaufland.pl/gazeta-reklamowa.html",
+   "flyer": true
+  },
+  "Auchan": {
+   "url": "https://www.auchan.pl/pl/gazetki",
+   "flyer": true
+  },
+  "Carrefour": {
+   "url": "https://www.carrefour.pl/gazetka-handlowa",
+   "flyer": true,
+   "unchecked": true
+  },
+  "Żabka": {
+   "url": "https://gazetka.zabka.pl/",
+   "flyer": true
+  },
+  "Dino": {
+   "url": "https://marketdino.pl/gazetki/lista/standard",
+   "flyer": true
+  },
+  "Netto": {
+   "url": "https://netto.pl/gazetka-netto/",
+   "flyer": true
+  },
+  "Aldi": {
+   "url": "https://www.aldi.pl/oferty.html",
+   "flyer": true
+  },
+  "Intermarché": {
+   "url": "https://intermarche.pl/gazetka",
+   "flyer": true
+  },
+  "Stokrotka": {
+   "url": "https://stokrotka.pl/oferta/gazetki-promocyjne/",
+   "flyer": true
+  },
+  "Lewiatan": {
+   "url": "https://lewiatan.pl/aktualna-gazetka",
+   "flyer": true
+  },
+  "Polomarket": {
+   "url": "https://polomarket.pl/gazetka",
+   "flyer": true,
+   "unchecked": true
+  }
+ }
+}
