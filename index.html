@@ -65,6 +65,15 @@
       body {
         overflow: hidden;
       }
+      /* iPhone (17.12, zrzut właściciela): przy przewijaniu przesuwała się CAŁA aplikacja (okno strony), a nie lista —
+         pasek zakładek uciekał w górę i zostawał pusty pas. Okno strony przyklejone na stałe, przewijają się tylko listy. */
+      html,
+      body {
+        position: fixed;
+        inset: 0;
+        overflow: hidden;
+        overscroll-behavior: none;
+      }
       /* These styles make the root element full-height */
       #root {
         display: flex;
@@ -78,9 +87,19 @@
   <meta name="color-scheme" content="only light">
   <style>:root{color-scheme:only light}</style>
 <meta name="theme-color" content="#E0607E">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="FitApp"><meta name="theme-color" content="#F3ECFF"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="apple-touch-icon.png"><script>window.__FITAPP_BUILD="20261217-0938-becb53";</script><link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-status-bar-style" content="default"></head>
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="FitApp"><meta name="theme-color" content="#F3ECFF"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="apple-touch-icon.png"><script>window.__FITAPP_BUILD="20261217-0954-becb53";</script><link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-status-bar-style" content="default"></head>
 
   <body>
+  <script>
+    // iPhone: po schowaniu klawiatury Safari potrafi zostawić stronę przesuniętą w górę — wracamy na miejsce
+    (function(){
+      function typing(){var a=document.activeElement;return a&&(a.tagName==="INPUT"||a.tagName==="TEXTAREA"||a.isContentEditable);}
+      function reset(){if(!typing()&&(window.scrollY||window.scrollX||document.documentElement.scrollTop||document.body.scrollTop)){window.scrollTo(0,0);document.documentElement.scrollTop=0;document.body.scrollTop=0;}}
+      window.addEventListener("scroll",reset,{passive:true});
+      document.addEventListener("focusout",function(){setTimeout(reset,60);setTimeout(reset,400);});
+      if(window.visualViewport)window.visualViewport.addEventListener("resize",function(){setTimeout(reset,60);});
+    })();
+  </script>
     <!-- Use static rendering with Expo Router to support running without JavaScript. -->
     <noscript> You need to enable JavaScript to run this app. </noscript>
     <!-- The root element for your Expo app. -->
