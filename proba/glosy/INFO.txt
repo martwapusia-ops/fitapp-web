@@ -1,0 +1,5 @@
+Głosy trenerów w tym folderze są wygenerowane przez sztuczną inteligencję: program VoxCPM2 (OpenBMB, licencja Apache 2.0) wymyślił je z opisu słownego.
+Nie są nagraniem ani naśladowaniem żadnej prawdziwej osoby.
+
+The coach voices in this folder are AI-generated (VoxCPM2 by OpenBMB, Apache 2.0) and were designed from text descriptions.
+They are not recordings or imitations of any real person.
